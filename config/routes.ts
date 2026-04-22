@@ -43,10 +43,36 @@
 		component: './TodoList',
 	},
 	{
-		path: '/QuanLyPhongHoc',
-		name: 'QuanLyPhongHoc',
+		path: '/Blog',
+		name: 'Blog',
 		icon: 'OrderedListOutlined',
-		component: './QuanLyPhongHoc/index',
+		routes: [
+			{
+				path: '/Blog',
+				exact: true,
+				component: './Blog',
+			},
+			{
+				path: '/Blog/post/:slug',
+				component: './Blog/Detail',
+				hideInMenu: true,
+			},
+			{
+				path: '/Blog/about',
+				name: 'BlogAbout',
+				component: './Blog/About',
+			},
+			{
+				path: '/Blog/manage/posts',
+				name: 'BlogManagePosts',
+				component: './Blog/ManagePosts',
+			},
+			{
+				path: '/Blog/manage/tags',
+				name: 'BlogManageTags',
+				component: './Blog/ManageTags',
+			},
+		],
 	},
 
 
