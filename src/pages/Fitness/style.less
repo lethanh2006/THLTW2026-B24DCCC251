@@ -1,0 +1,36 @@
+.fitness-page {
+	.fitness-title-row {
+		display: flex;
+		align-items: center;
+		justify-content: space-between;
+		margin-bottom: 16px;
+		gap: 12px;
+		flex-wrap: wrap;
+	}
+
+	.fitness-section-card.ant-card {
+		height: auto;
+	}
+
+	.fitness-filter-row {
+		margin-bottom: 16px;
+	}
+
+	.fitness-grid-card {
+		cursor: pointer;
+		transition: transform 0.2s ease, box-shadow 0.2s ease;
+
+		&:hover {
+			transform: translateY(-3px);
+			box-shadow: 0 8px 24px rgba(0, 0, 0, 0.08);
+		}
+	}
+
+	.fitness-goal-value-input {
+		max-width: 120px;
+	}
+
+	.fitness-timeline-note {
+		color: rgba(0, 0, 0, 0.65);
+	}
+}

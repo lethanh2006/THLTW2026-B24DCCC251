@@ -43,37 +43,42 @@
 		component: './TodoList',
 	},
 	{
-		path: '/Blog',
-		name: 'Blog',
-		icon: 'OrderedListOutlined',
+		path: '/fitness',
+		name: 'FitnessHealth',
+		icon: 'HeartOutlined',
 		routes: [
 			{
-				path: '/Blog',
-				exact: true,
-				component: './Blog',
+				path: '/fitness/dashboard',
+				name: 'Dashboard',
+				component: './Fitness/Dashboard',
 			},
 			{
-				path: '/Blog/post/:slug',
-				component: './Blog/Detail',
-				hideInMenu: true,
+				path: '/fitness/workout-log',
+				name: 'WorkoutLog',
+				component: './Fitness/WorkoutLog',
 			},
 			{
-				path: '/Blog/about',
-				name: 'BlogAbout',
-				component: './Blog/About',
+				path: '/fitness/health-metrics',
+				name: 'HealthMetrics',
+				component: './Fitness/HealthMetrics',
 			},
 			{
-				path: '/Blog/manage/posts',
-				name: 'BlogManagePosts',
-				component: './Blog/ManagePosts',
+				path: '/fitness/goals',
+				name: 'Goals',
+				component: './Fitness/Goals',
 			},
 			{
-				path: '/Blog/manage/tags',
-				name: 'BlogManageTags',
-				component: './Blog/ManageTags',
+				path: '/fitness/exercise-library',
+				name: 'ExerciseLibrary',
+				component: './Fitness/ExerciseLibrary',
+			},
+			{
+				path: '/fitness',
+				redirect: '/fitness/dashboard',
 			},
 		],
 	},
+	
 
 
 	// DANH MUC HE THONG
