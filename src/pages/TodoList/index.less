@@ -1,0 +1,229 @@
+.task-board-page {
+	min-height: 100%;
+	padding: 24px;
+	background: linear-gradient(135deg, #f4f7fb 0%, #eef4ff 55%, #f8fafc 100%);
+}
+
+.task-board-page__shell.ant-card {
+	height: auto;
+	border-radius: 24px;
+	box-shadow: 0 24px 60px rgba(15, 23, 42, 0.08);
+}
+
+.task-board-page__header {
+	display: flex;
+	justify-content: space-between;
+	gap: 24px;
+	align-items: flex-start;
+	margin-bottom: 24px;
+	flex-wrap: wrap;
+}
+
+.task-board-page__eyebrow {
+	font-size: 12px;
+	font-weight: 700;
+	letter-spacing: 0.14em;
+	text-transform: uppercase;
+	color: #4f46e5;
+}
+
+.task-board-page__title {
+	margin: 8px 0 8px;
+	font-size: 32px;
+	line-height: 1.1;
+	color: #0f172a;
+}
+
+.task-board-page__description {
+	max-width: 760px;
+	margin: 0;
+	color: #475569;
+	font-size: 15px;
+	line-height: 1.7;
+}
+
+.kanban-column-card.ant-card {
+	height: 100%;
+	border-radius: 18px;
+	background: rgba(255, 255, 255, 0.88);
+}
+
+.kanban-column {
+	min-height: 240px;
+	display: flex;
+	flex-direction: column;
+	gap: 12px;
+}
+
+.kanban-column--active {
+	background: rgba(79, 70, 229, 0.04);
+	border-radius: 14px;
+}
+
+.kanban-card {
+	padding: 16px;
+	border: 1px solid #e2e8f0;
+	border-radius: 16px;
+	background: #fff;
+	box-shadow: 0 8px 24px rgba(15, 23, 42, 0.05);
+	cursor: grab;
+}
+
+.kanban-card__header,
+.kanban-card__meta,
+.kanban-card__actions {
+	display: flex;
+	align-items: center;
+	justify-content: space-between;
+	gap: 12px;
+}
+
+.kanban-card__title {
+	margin-bottom: 8px !important;
+	color: #0f172a !important;
+}
+
+.kanban-card__description {
+	margin-bottom: 12px !important;
+	color: #475569;
+}
+
+.kanban-card__meta {
+	align-items: flex-start;
+	flex-direction: column;
+	margin-bottom: 12px;
+}
+
+.kanban-card__deadline {
+	font-size: 12px;
+	font-weight: 600;
+	color: #64748b;
+}
+
+.kanban-card__deadline--overdue {
+	color: #dc2626;
+}
+
+.kanban-card__tags {
+	display: flex;
+	flex-wrap: wrap;
+	gap: 6px;
+}
+
+.task-table-panel {
+	display: flex;
+	flex-direction: column;
+	gap: 16px;
+}
+
+.task-table-panel__filters {
+	justify-content: space-between;
+}
+
+.task-table-panel__task-title {
+	font-weight: 600;
+	color: #0f172a;
+}
+
+.task-table-panel__task-description {
+	max-width: 520px;
+	color: #64748b;
+	font-size: 12px;
+	line-height: 1.5;
+}
+
+.task-form-modal__footer {
+	display: flex;
+	justify-content: flex-end;
+	gap: 8px;
+	margin-top: 24px;
+}
+
+.task-stat-card.ant-card {
+	height: 100%;
+	border: 0;
+	border-radius: 20px;
+	box-shadow: 0 16px 40px rgba(15, 23, 42, 0.08);
+	overflow: hidden;
+}
+
+.task-stat-card .ant-statistic-title {
+	color: rgba(15, 23, 42, 0.7);
+	font-weight: 600;
+}
+
+.task-stat-card .ant-statistic-content {
+	color: #0f172a;
+	font-size: 30px;
+	font-weight: 700;
+}
+
+.task-stat-card-total {
+	background: linear-gradient(135deg, #e0f2fe 0%, #dbeafe 100%);
+}
+
+.task-stat-card-completed {
+	background: linear-gradient(135deg, #dcfce7 0%, #d1fae5 100%);
+}
+
+.task-stat-card-overdue {
+	background: linear-gradient(135deg, #fee2e2 0%, #fecaca 100%);
+}
+
+.task-hero-card.ant-card {
+	height: auto;
+	border-radius: 24px;
+	background: linear-gradient(135deg, #0f172a 0%, #1d4ed8 55%, #4f46e5 100%);
+	color: #fff;
+}
+
+.task-hero-card .ant-card-body {
+	padding: 28px;
+}
+
+.task-hero-card__inner {
+	display: flex;
+	justify-content: space-between;
+	gap: 24px;
+	align-items: center;
+	flex-wrap: wrap;
+}
+
+.task-hero-card__eyebrow {
+	display: inline-block;
+	margin-bottom: 10px;
+	font-size: 12px;
+	letter-spacing: 0.14em;
+	text-transform: uppercase;
+	color: rgba(255, 255, 255, 0.72);
+}
+
+.task-hero-card__title {
+	margin: 0 0 12px;
+	font-size: 28px;
+	line-height: 1.2;
+	color: #fff;
+}
+
+.task-hero-card__description {
+	max-width: 760px;
+	margin: 0;
+	color: rgba(255, 255, 255, 0.84);
+	font-size: 15px;
+	line-height: 1.7;
+}
+
+.task-hero-card__progress {
+	display: flex;
+	flex-direction: column;
+	align-items: center;
+	min-width: 180px;
+	gap: 10px;
+	color: #fff;
+}
+
+.task-hero-card__progress .ant-progress-text,
+.task-hero-card__progress-label {
+	color: #fff !important;
+	font-weight: 600;
+}

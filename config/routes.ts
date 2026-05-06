@@ -42,42 +42,6 @@
 		icon: 'OrderedListOutlined',
 		component: './TodoList',
 	},
-	{
-		path: '/fitness',
-		name: 'FitnessHealth',
-		icon: 'HeartOutlined',
-		routes: [
-			{
-				path: '/fitness/dashboard',
-				name: 'Dashboard',
-				component: './Fitness/Dashboard',
-			},
-			{
-				path: '/fitness/workout-log',
-				name: 'WorkoutLog',
-				component: './Fitness/WorkoutLog',
-			},
-			{
-				path: '/fitness/health-metrics',
-				name: 'HealthMetrics',
-				component: './Fitness/HealthMetrics',
-			},
-			{
-				path: '/fitness/goals',
-				name: 'Goals',
-				component: './Fitness/Goals',
-			},
-			{
-				path: '/fitness/exercise-library',
-				name: 'ExerciseLibrary',
-				component: './Fitness/ExerciseLibrary',
-			},
-			{
-				path: '/fitness',
-				redirect: '/fitness/dashboard',
-			},
-		],
-	},
 	
 
 
@@ -119,6 +83,7 @@
 	},
 	{
 		path: '/',
+		redirect: '/dashboard',
 	},
 	{
 		path: '/403',
